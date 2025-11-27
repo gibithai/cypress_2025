@@ -1,0 +1,15 @@
+#misc
+.vscode
+.DS_Store
+
+# Node Packages
+node_modules
+
+# Files for Cypress tests.
+cypress.env.json
+cypress/videos
+cypress/reports
+cypress/screenshots
+cypress/downloads
+reports
+
